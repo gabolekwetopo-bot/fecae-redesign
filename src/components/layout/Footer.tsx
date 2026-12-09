@@ -61,16 +61,24 @@ export function Footer() {
 
         </div>
 
-        <div className="border-t border-brand-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-brand-300">
-          <p>© {new Date().getFullYear()} FECAE Redesign Demo. All rights reserved.</p>
-          <div className="flex space-x-4 mt-4 md:mt-0 items-center">
-            <span>Privacy Policy (Demo)</span>
-            <span>Accessibility (Demo)</span>
-            {/* The discreet Admin Link */}
-            <Link to="/admin/login" className="flex items-center hover:text-white transition-colors ml-4 pl-4 border-l border-brand-700" title="Administrator Portal">
-              <Lock className="w-3 h-3 mr-1" /> Admin
+        <div className="border-t border-brand-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-brand-300 gap-4">
+          
+          {/* Left Side: Copyright & Admin Link */}
+          <div className="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+            <p>© {new Date().getFullYear()} FECAE Redesign Demo. All rights reserved.</p>
+            
+            {/* The Admin Link - Now highly visible */}
+            <Link to="/admin/login" className="flex items-center bg-brand-800 px-3 py-1.5 rounded hover:bg-brand-700 hover:text-white transition-colors border border-brand-700" title="Administrator Portal">
+              <Lock className="w-3 h-3 mr-2" /> Admin Portal
             </Link>
           </div>
+
+          {/* Right Side: Legal Links */}
+          <div className="flex space-x-4">
+            <span>Privacy Policy (Demo)</span>
+            <span>Accessibility (Demo)</span>
+          </div>
+          
         </div>
       </Container>
     </footer>
