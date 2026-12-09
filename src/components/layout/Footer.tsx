@@ -1,6 +1,6 @@
 ﻿import { Link } from 'react-router-dom';
 import { Container } from '../ui/Container';
-import { MapPin, Phone, Mail } from 'lucide-react';
+import { MapPin, Phone, Mail, Lock } from 'lucide-react';
 
 export function Footer() {
   return (
@@ -63,9 +63,13 @@ export function Footer() {
 
         <div className="border-t border-brand-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-brand-300">
           <p>© {new Date().getFullYear()} FECAE Redesign Demo. All rights reserved.</p>
-          <div className="flex space-x-4 mt-4 md:mt-0">
+          <div className="flex space-x-4 mt-4 md:mt-0 items-center">
             <span>Privacy Policy (Demo)</span>
             <span>Accessibility (Demo)</span>
+            {/* The discreet Admin Link */}
+            <Link to="/admin/login" className="flex items-center hover:text-white transition-colors ml-4 pl-4 border-l border-brand-700" title="Administrator Portal">
+              <Lock className="w-3 h-3 mr-1" /> Admin
+            </Link>
           </div>
         </div>
       </Container>
