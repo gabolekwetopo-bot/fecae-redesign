@@ -13,6 +13,7 @@ import { AdminLogin } from './pages/admin/AdminLogin';
 import { AdminLayout } from './pages/admin/AdminLayout';
 import { AdminDashboard } from './pages/admin/AdminDashboard';
 import { AdminPages } from './pages/admin/AdminPages';
+import { AdminSettings } from './pages/admin/AdminSettings';
 import { ProtectedRoute } from './components/auth/ProtectedRoute';
 
 const router = createBrowserRouter([
@@ -27,7 +28,7 @@ const router = createBrowserRouter([
       { path: 'referrals', element: <Referrals /> },
       { path: 'contact', element: <Contact /> },
       { path: 'resources', element: <Resources /> },
-      { path: 'page/:slug', element: <DynamicPage /> }, // <-- ADDED THIS
+      { path: 'page/:slug', element: <DynamicPage /> },
     ],
   },
   {
@@ -44,6 +45,7 @@ const router = createBrowserRouter([
     children: [
       { path: 'dashboard', element: <AdminDashboard /> },
       { path: 'pages', element: <AdminPages /> },
+      { path: 'settings', element: <AdminSettings /> },
     ],
   },
 ]);
