@@ -1,5 +1,4 @@
 ﻿import { PageHeader } from '../components/layout/PageHeader';
-import { Container } from '../components/ui/Container';
 import { ServicesGrid } from '../components/sections/ServicesGrid';
 
 export function Programs() {
