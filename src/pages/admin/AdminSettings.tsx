@@ -1,12 +1,12 @@
 ﻿import { useState } from 'react';
-import { useAuth } from 'react-firebase-hooks/auth';
+import { useAuthState } from 'react-firebase-hooks/auth';
 import { auth } from '../../lib/firebase';
 import { Input } from '../../components/ui/Input';
 import { Button } from '../../components/ui/Button';
 import { CheckCircle } from 'lucide-react';
 
 export function AdminSettings() {
-  const [user] = useAuth(auth);
+  const [user] = useAuthState(auth);
   const [isSaving, setIsSaving] = useState(false);
   const [message, setMessage] = useState('');
 
